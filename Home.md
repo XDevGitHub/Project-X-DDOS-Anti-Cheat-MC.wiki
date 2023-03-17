@@ -11,4 +11,7 @@ Q: When Is It Going To Be Availible
     
    A: 07.23.23
 
-
+Q: What Does X DDOS Anti Cheat MC Stand For And Mean
+   
+   A: X Denial Of Service Attack Anti Cheat Of Minecraft, What It Is Going To Do Is Block DDOS Attacks On Minecraft Servers And It Will Act As   
+      Anti Cheat
